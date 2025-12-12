@@ -1,5 +1,5 @@
 Deploy smart contract:
-```solidity
+```bash
 forge create src/basics/UserStorage/UserStorage.sol:UserStorage \
 --rpc-url "http://127.0.0.1:8545" \
 --broadcast \
